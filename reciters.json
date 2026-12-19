@@ -1,4 +1,16 @@
 {
-  "version": 1,
-  "reciters": []
+  "version": 2,
+  "reciters": [
+    {
+      "id": 30001,
+      "moshaf_id": 30001,
+      "name": "Abdullah Al-Maliki",
+      "letter": "A",
+      "server_url": "https://podcasts.qurancentral.com/abdullah-al-maliki",
+      "moshaf_name": "Rewayat Hafs A'n Assem - Murattal",
+      "surah_total": 27,
+      "surah_list": "18,19,61,62,66,67,69,73,75,79,80,81,82,83,84,85,88,89,90,91,92,93,94,98,100,104,107",
+      "read_id": 0
+    }
+  ]
 }
